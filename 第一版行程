@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2026 瀨戶內海・高松四天三夜行程</title>
+  <style>
+    :root {
+      --bg: #f6f8fa;
+      --card: #ffffff;
+      --primary: #1e4e79;
+      --accent: #2b7a78;
+      --highlight: #fff8e6;
+      --border: #e1e8ed;
+      --text: #222831;
+      --muted: #5c6773;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans TC", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    header {
+      background: linear-gradient(135deg, #1e4e79, #2b7a78);
+      color: #fff;
+      padding: 28px 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0 0 8px;
+      font-size: 1.5rem;
+      letter-spacing: 0.5px;
+    }
+    header p {
+      margin: 0;
+      font-size: 0.92rem;
+      opacity: 0.92;
+    }
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 18px 16px 48px;
+    }
+    .stay-card {
+      background: var(--card);
+      border-left: 4px solid var(--accent);
+      border-radius: 10px;
+      padding: 14px 16px;
+      margin-bottom: 18px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+    }
+    .stay-card strong { color: var(--primary); }
+    .nav-tabs {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding-bottom: 8px;
+      margin-bottom: 14px;
+    }
+    .nav-tabs a {
+      text-decoration: none;
+      background: var(--card);
+      color: var(--primary);
+      border: 1px solid var(--border);
+      padding: 6px 14px;
+      border-radius: 20px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+    .day-card {
+      background: var(--card);
+      border-radius: 12px;
+      padding: 18px;
+      margin-bottom: 18px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    }
+    .day-title {
+      margin: 0 0 12px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+      font-size: 1.15rem;
+      color: var(--primary);
+    }
+    .info-box {
+      background: var(--highlight);
+      border: 1px solid #f0dfa8;
+      border-radius: 8px;
+      padding: 12px 14px;
+      margin-bottom: 14px;
+      font-size: 0.92rem;
+    }
+    .info-box strong { color: #8a5a00; }
+    .timeline {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    .timeline li {
+      position: relative;
+      padding-left: 16px;
+      margin-bottom: 12px;
+      border-left: 2px solid #cbd5e1;
+    }
+    .timeline li:last-child { margin-bottom: 0; }
+    .time-badge {
+      display: inline-block;
+      background: #eef4f8;
+      color: var(--primary);
+      font-weight: 700;
+      font-size: 0.84rem;
+      padding: 2px 8px;
+      border-radius: 5px;
+      margin-bottom: 4px;
+    }
+    .sub-list {
+      margin: 6px 0 0;
+      padding-left: 18px;
+      color: var(--muted);
+      font-size: 0.93rem;
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.82rem;
+      margin-top: 24px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>高松・小豆島 四天三夜行程表</h1>
+  <p>2026/12/14 (一) – 12/17 (四) ｜ 星宇航空 台中往返</p>
+</header>
+
+<div class="container">
+  <div class="stay-card">
+    <strong>住宿據點：</strong>atic Guesthouse<br>
+    <span style="font-size:0.9rem;color:#5c6773;">〒760-0052 香川縣高松市瓦町 1-11-1 4F</span>
+  </div>
+
+  <div class="nav-tabs">
+    <a href="#day1">Day 1 抵達＆逛街</a>
+    <a href="#day2">Day 2 租車自駕</a>
+    <a href="#day3">Day 3 小豆島＆火車</a>
+    <a href="#day4">Day 4 栗林公園</a>
+  </div>
+
+  <!-- Day 1 -->
+  <section class="day-card" id="day1">
+    <h2 class="day-title">Day 1｜12/14 (週一) 台中出發 → 高松市區散步</h2>
+    <div class="info-box">
+      <strong>去程航班參考（依電子機票為準）：</strong><br>
+      台中清泉崗 (RMQ) 約 10:15～10:30 起飛 → 高松 (TAK) 約 13:55～14:15 抵達
+    </div>
+    <ul class="timeline">
+      <li>
+        <span class="time-badge">14:40 – 15:30 進市區安頓</span><br>
+        入境後搭機場利木津巴士進市區，先至 <strong>atic Guesthouse</strong> 辦理入住或寄放行李。
+      </li>
+      <li>
+        <span class="time-badge">15:30 後 下午茶／晚午餐烏龍麵</span><br>
+        因上原屋本店 14:30 打烊，建議改吃下午有營業的市區名店（如 <strong>手打十段うどんバカ一代</strong> 營業至 18:00，或 <strong>めりけんや高松站前店</strong> 營業至 20:00）。
+      </li>
+      <li>
+        <span class="time-badge">下午～傍晚 逛古著＆球鞋</span><br>
+        以瓦町、丸龜町、龜井町、紺屋町為核心步行挖寶：
+        <ul class="sub-list">
+          <li><strong>古著：</strong>FUZZ（龜井町，至 20:00）、SHIFT（丸龜町，至 19:00）、Fog（瓦町，至 20:00）、Aoi Hitsuji（本町）、無人古着屋 NOTIME 高松店（24H）。</li>
+          <li><strong>球鞋／選物：</strong>Onitsuka Tiger 高松店（丸龜町，至 20:00）、GG-store（紺屋町）、In STATE TAKAMATSU（紺屋町，至 19:30），順逛高松中央商店街。</li>
+        </ul>
+      </li>
+      <li>
+        <span class="time-badge">晚餐 17:00 – 22:30</span><br>
+        前往瓦町的 <strong>Yuu</strong>（Kawaramachi 2-10-8）用餐，餐後步行回住處休息。
+      </li>
+    </ul>
+  </section>
+
+  <!-- Day 2 -->
+  <section class="day-card" id="day2">
+    <h2 class="day-title">Day 2｜12/15 (週二) 租車自駕 → 屋島寺 → 北濱 Alley</h2>
+    <div class="info-box">
+      <strong>Orix 租車預約資訊（預約完成：2026-12-01 10:44:09）：</strong><br>
+      店舖：<strong>高松站前店</strong>（原店取還）｜ 車型：SA CLASS 禁菸小型車<br>
+      時段：<strong>2026/12/15 (週二) 08:30 ～ 19:00</strong>
+    </div>
+    <ul class="timeline">
+      <li>
+        <span class="time-badge">08:30 取車 → 屋島寺</span><br>
+        攜帶護照、台灣駕照正本與日文譯本至高松站前店取車，自駕上山參訪 <strong>屋島寺</strong>，眺望瀨戶內海景致（約 1.5～2 小時）。
+      </li>
+      <li>
+        <span class="time-badge">中午～下午 北濱 Alley＆海岸兜風</span><br>
+        停好車後散步 <strong>北濱 Alley</strong>（週二營業至 17:30），在舊倉庫港邊喝咖啡、逛小店；有空檔可沿海岸線兜風。
+      </li>
+      <li>
+        <span class="time-badge">19:00 前還車 → 晚餐 Kitchen Road</span><br>
+        預留加油時間於 19:00 前開回 Orix 高松站前店還車，接著前往龜井町 <strong>Kitchen Road</strong>（週二 17:30～22:00）用餐，餐後步行回住處。
+      </li>
+    </ul>
+  </section>
+
+  <!-- Day 3 -->
+  <section class="day-card" id="day3">
+    <h2 class="day-title">Day 3｜12/16 (週三) 小豆島快閃 → 瀨戶大橋火車</h2>
+    <div class="info-box">
+      <strong>本日船班＆鐵道時刻：</strong><br>
+      去程渡輪：<strong>08:02</strong> 高松港 → 土庄港 ｜ 回程渡輪：<strong>11:25</strong> 土庄港 → 高松港<br>
+      快速 Marine Liner（往岡山方向，直達兒島無須轉乘）：<br>
+      ・班次 A：<strong>13:10</strong> 高松發 → <strong>13:39</strong> 兒島到（約 29 分鐘）<br>
+      ・班次 B：<strong>13:40</strong> 高松發 → <strong>14:10</strong> 兒島到（約 30 分鐘）
+    </div>
+    <ul class="timeline">
+      <li>
+        <span class="time-badge">08:02 – 12:25 小豆島跳島</span><br>
+        提前 20～30 分鐘抵達高松港搭船；約 09:02 抵達土庄港後在周邊散步（如天使之路、迷路之町或搭計程車短程移動，注意海風保暖），搭乘 11:25 船班返抵高松港。
+      </li>
+      <li>
+        <span class="time-badge">12:25 – 13:40 午餐＆銜接 JR 高松站</span><br>
+        高松港步行至 JR 高松站僅需約 5～8 分鐘，在車站周邊簡單用餐或買輕食後上車。
+      </li>
+      <li>
+        <span class="time-badge">下午～晚上 跨海鐵道＆兒島散策</span><br>
+        搭乘快速 Marine Liner 體驗瀨戶大橋跨海風景，抵達兒島後逛逛牛仔褲街周邊，再視體力搭車返回高松市區休息覓食。
+      </li>
+    </ul>
+  </section>
+
+  <!-- Day 4 -->
+  <section class="day-card" id="day4">
+    <h2 class="day-title">Day 4｜12/17 (週四) 栗林公園 → 搭機返回台中</h2>
+    <div class="info-box">
+      <strong>回程航班參考（依電子機票為準）：</strong><br>
+      高松 (TAK) 約 14:55～15:15 起飛 → 台中清泉崗 (RMQ) 約 17:05～17:25 抵達
+    </div>
+    <ul class="timeline">
+      <li>
+        <span class="time-badge">08:30 – 10:30 栗林公園</span><br>
+        一早前往 <strong>栗林公園</strong> 散步約 1.5～2 小時，欣賞早晨光影與池泉松林造景。
+      </li>
+      <li>
+        <span class="time-badge">11:00 – 12:30 取行李前往機場</span><br>
+        返回 <strong>atic Guesthouse</strong> 拿行李，於瓦町或縣廳通搭乘機場利木津巴士前往高松機場（車程約 35～45 分鐘），辦理登機返台。
+      </li>
+    </ul>
+  </section>
+
+  <footer>
+    高松四天三夜隨身行程表
+  </footer>
+</div>
+
+</body>
+</html>
